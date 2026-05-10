@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="vibrant_coral">#FF4B4B</color>
+    <color name="deep_navy">#0A0A2A</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="background_white">#FFFFFF</color>
+    <color name="off_white">#F8F9FA</color>
+    <color name="soft_gray">#F1F3F5</color>
+    <color name="medium_gray">#ADB5BD</color>
+    <color name="dark_gray">#495057</color>
+    <color name="text_black">#212529</color>
+
+    <!-- UI Accent Colors -->
+    <color name="glass_white">#CCFFFFFF</color>
+    <color name="shadow_color">#1A000000</color>
+
+    <!-- Personal Color Palettes (Example: Autumn Mute) -->
+    <color name="autumn_warm_1">#8D4E33</color>
+    <color name="autumn_warm_2">#C17F59</color>
+    <color name="autumn_warm_3">#E4A47C</color>
+    <color name="autumn_warm_4">#D4AF37</color>
+
+    <!-- Winter Cool (Example) -->
+    <color name="winter_cool_1">#1A1A1A</color>
+    <color name="winter_cool_2">#4A0E0E</color>
+    <color name="winter_cool_3">#0E2F44</color>
+</resources>
